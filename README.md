@@ -16,7 +16,7 @@ Latte Chen 的小项目导航：<https://lattechen925.github.io/>
 
 | 项目 | 地址 |
 | --- | --- |
-| X 图片查看器 | <https://lattechen925.github.io/x-image-reader/> |
+| X 图片查看器 | <https://lattechen925.github.io/image-viewer-for-x/> |
 | AI 新闻监控 | <https://lattechen925.github.io/ai-news-monitor/> |
 | jarpeek | <https://jarpeek.vercel.app/> |
 
