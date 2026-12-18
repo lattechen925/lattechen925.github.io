@@ -138,7 +138,6 @@ h1, h2, h3, p, ol { margin-top: 0; }
 .project-row[data-project="x-image-reader"] { --accent: #8bd5ff; --accent-soft: rgba(139, 213, 255, 0.35); }
 .project-row[data-project="ai-news-monitor"] { --accent: #ff9c59; --accent-soft: rgba(255, 156, 89, 0.27); }
 .project-row[data-project="jarpeek"] { --accent: #7bd7bd; --accent-soft: rgba(123, 215, 189, 0.3); }
-.project-row[data-project="puppeteer-on-vercel"] { --accent: #b0a6ff; --accent-soft: rgba(176, 166, 255, 0.3); }
 .project-row:hover, .project-row.is-current { background: var(--accent-soft); box-shadow: inset 4px 0 0 var(--accent); }
 .row-num { display: block; padding-top: 15px; color: var(--muted); font-family: var(--mono); font-size: 10.5px; line-height: 1.4; letter-spacing: 0.02em; }
 .project-row:hover .row-num, .project-row.is-current .row-num { color: var(--ink); }
