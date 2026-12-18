@@ -44,6 +44,7 @@ python3 -m http.server 4180 --bind 127.0.0.1
 - `assets/avatar-64.png` / `apple-touch-icon.png`：favicon 与触摸图标
 - `assets/fonts/`：WOFF 字体子集与 OFL 许可
 - `assets/og-home.png`：1200×630 的分享封面
+- `x-image-reader/`：旧地址的跳转页；`404.html` 也会把 `/x-image-reader/*` 的旧链接转到新地址
 
 ## 已验证
 
