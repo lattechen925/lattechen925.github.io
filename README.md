@@ -18,7 +18,7 @@ Latte Chen 的小项目导航：<https://lattechen925.github.io/>
 | --- | --- |
 | X 图片查看器 | <https://lattechen925.github.io/image-viewer-for-x/> |
 | AI 新闻监控 | <https://lattechen925.github.io/ai-news-monitor/> |
-| jarpeek | <https://jarpeek.vercel.app/> |
+| jarpeek | <https://jarpeek.com/> |
 
 只收录当前可直接访问的线上项目；仓库里没有公开入口或已失效的 homepage 没有放进来。
 
